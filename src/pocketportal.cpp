@@ -9,6 +9,7 @@
 #include "Player.h"
 #include "ScriptMgr.h"
 #include "SharedDefines.h"
+#include "TemporarySummon.h"
 #include "Unit.h"
 
 enum PocketPortalNPC
